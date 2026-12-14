@@ -6,6 +6,7 @@
 - [docker-compose standalone (legado)](#docker-compose-standalone-legadoo)
 - [Opções](#opções)
 - [Subcomandos](#subcomandos)
+    - [compose config](Subcommands/docker_compose_config)
     - [compose down](Subcommands/docker_compose_down.md)
     - [compose logs](Subcommands/docker_compose_logs.md)
     - [compose ps](Subcommands/docker_compose_ps.md)
