@@ -2,7 +2,8 @@
 
 ### Sumário
 - [Descrição](#descrição)
-- [Prática](#prática)
+- [Prática com docker run](#prática-com-docker-run)
+- [Prática com compose file](#prática-com-compose-file)
 
 ---
 
@@ -14,7 +15,7 @@ Neste artigo será mostrado como criar um container **PostgreSQL** pegando uma i
 
 ---
 
-### Prática
+### Prática com docker run
 
 Para usar o PostgreSQL em containers Docker
 
@@ -37,7 +38,7 @@ psql -U postgres
 
 \l+
 
-create database nome_base_de_dados
+create database nome_base_de_dados;
 
 \l+
 
@@ -48,9 +49,17 @@ exit
 
 ---
 
-#### Usando compose file
+### Prática com compose file
 
-compose.yaml:
+Começando os comandos:
+
+```bash
+docker image ls
+
+vim compose.yaml
+```
+
+Conteúdo do compose.yaml:
 
 ```yaml
 services:
@@ -70,7 +79,28 @@ volumes:
   postgres14_data:
 ```
 
+Continuando os comandos:
+
 ```bash
+docker compose up -d
+
+docker container ls -a
+
+docker exec -it postgres-14 bash
+
+env
+
+psql -U postgres
+
+\l+
+
+create database nome_base_de_dados;
+
+\l+
+
+\q
+
+exit
 ```
 
 ---
