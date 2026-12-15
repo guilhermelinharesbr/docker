@@ -37,6 +37,7 @@ Edições principais:
 - [Site Portainer](https://www.portainer.io/)
 - [Guia de instalação](https://docs.portainer.io/start/install-ce/server/docker/linux)
 - [Portainer CE Docker Hub](https://hub.docker.com/r/portainer/portainer-ce)
+- [Documentação de como pegar o Token de instalação](https://docs.portainer.io/faqs/installing/setup-token)
 
 ---
 
