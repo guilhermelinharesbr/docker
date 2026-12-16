@@ -15,7 +15,9 @@
 O Portainer (portainer\.io) é uma interface gráfica web (painel visual) para gerenciar ambientes de containers, principalmente Docker e Docker Swarm, além de Kubernetes e Podman.
 Em vez de rodar tudo por SSH com comandos como `docker ps`, `docker logs` ou editar arquivos Compose manualmente no terminal, você visualiza e opera containers, imagens, volumes, redes e stacks (projetos Compose) pelo navegador.
 
-![portainer_tela.png](/Docker/images/Portainer/portainer_tela.png)
+Tela inicial Portainer versão 2.45.5 LTS:
+
+![portainer_versao_2.45.5_lts.png](/Docker/images/Portainer/portainer_versao_2.45.5_lts.png)
 
 O Portainer é composto por dois elementos: o **Portainer Server** e o **Portainer Agent**. Ambos são executados como contêineres Docker leves em um mecanismo Docker (Docker engine). 
 
@@ -42,6 +44,9 @@ Edições principais:
 ---
 
 ### Instalação
+
+Para a instalação do Portainer, primeiro é preciso ter o Docker instalado, caso não tenha seguir as orientações da página [Install Docker Engine](https://docs.docker.com/engine/install/).
+
 
 
 ---
