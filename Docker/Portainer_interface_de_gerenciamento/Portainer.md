@@ -47,6 +47,52 @@ Edições principais:
 
 Para a instalação do Portainer, primeiro é preciso ter o Docker instalado, caso não tenha seguir as orientações da página [Install Docker Engine](https://docs.docker.com/engine/install/).
 
+A documentação de instalação do Portainer CE está disponivel na página [Install Portainer CE with Docker on Linux](https://docs.portainer.io/start/install-ce/server/docker/linux), existem algumas maneiras de fazer esse processo, a que foi escolhida para ficar neste artigo foi usando o compose file. 
+
+Criar uma pasta para o portianer:
+```bash
+mkdir /opt/portainer
+cd /opt/portainer
+vim portainer-compose.yaml
+cat portainer-compose.yaml
+```
+
+```yaml
+services:
+  portainer:
+    container_name: portainer
+    image: portainer/portainer-ce:lts
+    restart: always
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - portainer_data:/data
+    ports:
+      - 9443:9443
+      - 8000:8000  # Remove if you do not intend to use Edge Agents
+
+volumes:
+  portainer_data:
+    name: portainer_data
+
+networks:
+  default:
+    name: portainer_network
+```
+
+Subindo o container: 
+
+```bash
+docker compose -f portainer-compose.yaml up -d
+```
+
+Listando o container criado: 
+
+```bash
+docker container ls -a
+```
+
+![docker_container_ls_pos_subir_o_docker_compose.png](/Docker/images/Portainer/docker_container_ls_pos_subir_o_docker_compose.png)
 
 
 ---
+
