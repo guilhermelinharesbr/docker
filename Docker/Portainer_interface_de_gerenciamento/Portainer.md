@@ -93,6 +93,23 @@ docker container ls -a
 
 ![docker_container_ls_pos_subir_o_docker_compose.png](/Docker/images/Portainer/docker_container_ls_pos_subir_o_docker_compose.png)
 
+A instalação está quase completa, agora para acessar a interface web do Portainer, basta digitar o endereço ip da VM e a porta 9443:
+- https\://localhost:9443 ou 
+- https://ip_da_vm:9443
+
+
+Será preciso configurar uma senha para o **usuário admin**, essa **senha** deve conter no mínimo 12 caracteres. Além disso é preciso informar o **Setup token**, onde ele será encontrado via docker logs, como pode ser visto na segunda imagem.
+
+![portainer_finalizando_instalacao.png](/Docker/images/Portainer/portainer_finalizando_instalacao.png)
+
+
+Pegando o token via comando `docker logs portainer`:
+
+![docker_logs_portainer.png](/Docker/images/Portainer/docker_logs_portainer.png)
+
+Após preencher a senha e Setup token clicar em **Create user**. Depois clicar em **Continue**.
+
+Pronto feito isso a instalação do Portainer terá sido realizada com sucesso.
 
 ---
 
