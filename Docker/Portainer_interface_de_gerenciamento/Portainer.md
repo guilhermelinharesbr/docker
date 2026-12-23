@@ -7,7 +7,6 @@
 - [Endereços na Web](#endereços-na-web)
 - [Instalação](#instalação)
 
-
 ---
 
 ### Descrição
@@ -113,3 +112,6 @@ Pronto feito isso a instalação do Portainer terá sido realizada com sucesso.
 
 ---
 
+[Voltar para o sumário do repositírio no README.md](/README.md)
+
+---
